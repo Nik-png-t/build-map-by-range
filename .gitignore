@@ -1,0 +1,7 @@
+.vscode/*
+build/*
+!build/builder_map_node
+launch/*
+maps/*
+sim/*
+scripts/*
