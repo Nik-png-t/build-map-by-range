@@ -1,0 +1,5 @@
+# ninja log v5
+6533	6839	1697272728786905422	builder_map_node	273b40cfc7943a3d
+6493	6532	1697272728482904912	libbuilder_map_lib.a	af9924cde07568c3
+9	5206	1697210292520598290	CMakeFiles/builder_map_node.dir/src/builder_map_node.cpp.o	6c6f58d4836dc23e
+9	6493	1697272728438904838	CMakeFiles/builder_map_lib.dir/src/builder_map.cpp.o	94c01b11d08bc02f
